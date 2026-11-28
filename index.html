@@ -1,0 +1,2260 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhilz Store x Joki Elite — Top Up Game & Jasa Joki Terpercaya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              bg: '#0b0e17',
+              card: '#131826',
+              cardHover: '#1a2135',
+              border: '#232c44',
+              primary: '#38bdf8',
+              accent: '#818cf8',
+              gold: '#fbbf24'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0b0e17;
+      color: #f1f5f9;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0b0e17; }
+    ::-webkit-scrollbar-thumb { background: #232c44; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
+    .drawer-transition { transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- SIDEBAR MENU GARIS 3 (HAMBURGER DRAWER) -->
+  <div id="drawerBackdrop" onclick="toggleDrawer(false)" class="fixed inset-0 bg-black/70 backdrop-blur-xs z-50 hidden opacity-0 transition-opacity"></div>
+  <aside id="sideDrawer" class="fixed top-0 left-0 bottom-0 w-72 bg-[#101522] border-r border-brand-border z-50 -translate-x-full drawer-transition flex flex-col">
+    <div class="h-16 px-4 border-b border-brand-border flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 to-indigo-600 flex items-center justify-center font-extrabold text-white text-sm shadow-lg shadow-sky-500/20">
+          DS
+        </div>
+        <div>
+          <p class="font-extrabold text-sm tracking-tight text-white leading-none">DHILZ STORE</p>
+          <p class="text-[11px] font-semibold text-sky-400 mt-0.5">x JOKI ELITE</p>
+        </div>
+      </div>
+      <button onclick="toggleDrawer(false)" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/80 transition" aria-label="Tutup Menu">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto p-4 space-y-5">
+      <div>
+        <p class="px-2 text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">Menu Navigasi</p>
+        <nav class="space-y-1">
+          <button onclick="navigateSection('home')" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-sky-500/10 hover:text-sky-400 transition">
+            <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            Beranda Top Up
+          </button>
+          <button onclick="openTrackModal()" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-sky-500/10 hover:text-sky-400 transition">
+            <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            Lacak Pesanan
+          </button>
+          <button onclick="openRedeemModal()" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-sky-500/10 hover:text-sky-400 transition">
+            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"/></svg>
+            Redeem Kode Diskon
+          </button>
+        </nav>
+      </div>
+
+      <div>
+        <p class="px-2 text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">Pilih Layanan Cepat</p>
+        <div id="drawerServiceList" class="space-y-1"></div>
+      </div>
+    </div>
+
+    <div class="p-4 border-t border-brand-border bg-[#0c101b]">
+      <button onclick="openAdminGate()" class="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-slate-200 transition">
+        <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+        <span id="drawerAdminLabel">Login Admin Panel</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- TOP NAVBAR (PRESISI & SEJAJAR) -->
+  <header class="sticky top-0 z-40 h-16 bg-[#0b0e17]/95 backdrop-blur-md border-b border-brand-border">
+    <div class="max-w-7xl mx-auto h-full px-3 sm:px-6 flex items-center justify-between gap-3">
+      <!-- Kiri: Tombol Garis 3 + Brand Logo -->
+      <div class="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
+        <button onclick="toggleDrawer(true)" class="w-10 h-10 rounded-xl bg-brand-card border border-brand-border hover:border-sky-400/60 flex items-center justify-center text-slate-200 hover:text-sky-400 transition" aria-label="Buka Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+        <a href="#top" onclick="navigateSection('home')" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 to-indigo-600 flex items-center justify-center font-extrabold text-white text-sm shadow-md shadow-sky-500/20">
+            DS
+          </div>
+          <div class="leading-tight">
+            <span class="block font-extrabold text-sm sm:text-base tracking-tight text-white">Dhilz Store</span>
+            <span class="block text-[10px] sm:text-[11px] font-bold text-sky-400">x Joki Elite</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Tengah: Search Bar Desktop -->
+      <div class="hidden md:flex flex-1 max-w-md mx-4">
+        <div class="relative w-full">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input id="quickSearchInput" oninput="handleQuickSearch(this.value)" type="text" placeholder="Cari nominal diamond, membership, joki..." class="w-full h-10 pl-10 pr-4 rounded-xl bg-brand-card border border-brand-border text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-sky-400 transition" />
+        </div>
+      </div>
+
+      <!-- Kanan: Status Sistem + Tombol Lacak -->
+      <div class="flex items-center gap-2 shrink-0">
+        <div id="headerSystemBadge" class="hidden sm:flex items-center gap-1.5 px-3 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Semua Normal</span>
+        </div>
+        <button onclick="openRedeemModal()" class="h-9 px-3 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-bold flex items-center gap-1.5 transition">
+          <span>🎟️</span>
+          <span class="hidden sm:inline">Redeem</span>
+        </button>
+        <button onclick="openTrackModal()" class="h-9 px-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-extrabold flex items-center gap-1.5 transition shadow-md shadow-sky-500/20">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <span>Cek Pesanan</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT STOREFRONT -->
+  <main id="storefrontView" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-6 space-y-6">
+
+    <!-- BANNER PROMO ALA WEB TOP UP PROFESIONAL -->
+    <section class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#11192e] via-[#162240] to-[#1e1b4b] border border-brand-border p-5 sm:p-8">
+      <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-2 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/30 text-sky-300 text-xs font-bold">
+            <span>⚡ Proses Kilat 1-5 Menit</span>
+            <span>•</span>
+            <span>24 Jam Nonstop</span>
+          </div>
+          <h1 class="text-xl sm:text-3xl font-extrabold text-white tracking-tight">
+            Top Up Game & Jasa Joki Terpercaya
+          </h1>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Layanan resmi Top Up Free Fire, Mobile Legends, Joki Rank Free Fire, serta Joki Kontak. Pilih game di bawah ini dan selesaikan transaksi dalam hitungan detik.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <button onclick="openRedeemModal()" class="px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs transition shadow-lg shadow-amber-500/10">
+            Punya Kode Diskon? Klaim Disini
+          </button>
+        </div>
+      </div>
+      <div class="absolute -right-10 -bottom-16 w-64 h-64 rounded-full bg-sky-500/10 blur-3xl pointer-events-none"></div>
+    </section>
+
+    <!-- BANNER PERINGATAN JIKA ADA LAYANAN ERROR -->
+    <div id="maintenanceAlertBanner" class="hidden rounded-2xl bg-rose-500/10 border border-rose-500/30 p-4 flex items-start gap-3">
+      <div class="w-8 h-8 rounded-lg bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0 font-bold">!</div>
+      <div class="text-xs sm:text-sm">
+        <p class="font-bold text-rose-300">Informasi Status Layanan</p>
+        <p id="maintenanceAlertText" class="text-rose-200/80 mt-0.5"></p>
+      </div>
+    </div>
+
+    <!-- PILIH LAYANAN UTAMA (4 KATEGORI) -->
+    <section class="space-y-3">
+      <div class="flex items-center justify-between">
+        <h2 class="text-sm sm:text-base font-extrabold text-white tracking-tight">Pilih Kategori Layanan</h2>
+        <span class="text-xs text-slate-400">4 Layanan Tersedia</span>
+      </div>
+      <div id="serviceSelectorGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
+    </section>
+
+    <!-- ALUR PEMESANAN BERTAHAP (ALA CODASHOP / TOPUPKU) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- KOLOM KIRI (8 KOLOM): STEP 1, STEP 2, STEP 3, STEP 4 -->
+      <div class="lg:col-span-8 space-y-5">
+
+        <!-- STEP 1: DATA AKUN / TARGET -->
+        <div class="rounded-2xl bg-brand-card border border-brand-border p-4 sm:p-6 space-y-4">
+          <div class="flex items-center gap-3 border-b border-brand-border pb-3.5">
+            <span class="w-7 h-7 rounded-lg bg-sky-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">1</span>
+            <div>
+              <h3 id="step1Title" class="font-extrabold text-sm sm:text-base text-white">Masukkan Data Akun</h3>
+              <p id="step1Subtitle" class="text-xs text-slate-400">Pastikan data yang dimasukkan sudah benar</p>
+            </div>
+          </div>
+
+          <!-- Status Error Overlay jika layanan sedang maintenance -->
+          <div id="serviceErrorNotice" class="hidden rounded-xl bg-rose-500/10 border border-rose-500/30 p-4 text-center space-y-1.5">
+            <p class="text-sm font-extrabold text-rose-400">⚠️ Layanan Sedang Error / Maintenance</p>
+            <p id="serviceErrorReason" class="text-xs text-rose-200/90">Mohon maaf, layanan ini sedang dalam perbaikan sementara.</p>
+          </div>
+
+          <div id="step1FormFields" class="space-y-3"></div>
+        </div>
+
+        <!-- STEP 2: PILIH NOMINAL / PAKET -->
+        <div class="rounded-2xl bg-brand-card border border-brand-border p-4 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-brand-border pb-3.5">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-sky-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">2</span>
+              <div>
+                <h3 id="step2Title" class="font-extrabold text-sm sm:text-base text-white">Pilih Nominal Top Up</h3>
+                <p class="text-xs text-slate-400">Klik item untuk memilih harga terbaik</p>
+              </div>
+            </div>
+            <!-- Search mobile -->
+            <input oninput="handleQuickSearch(this.value)" type="text" placeholder="Filter item..." class="md:hidden h-8 px-3 rounded-lg bg-[#0b0e17] border border-brand-border text-xs text-slate-200 focus:outline-none focus:border-sky-400" />
+          </div>
+
+          <div id="itemsGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3"></div>
+        </div>
+
+        <!-- STEP 3: KODE PROMO / DISKON -->
+        <div class="rounded-2xl bg-brand-card border border-brand-border p-4 sm:p-6 space-y-4">
+          <div class="flex items-center gap-3 border-b border-brand-border pb-3.5">
+            <span class="w-7 h-7 rounded-lg bg-sky-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">3</span>
+            <div>
+              <h3 class="font-extrabold text-sm sm:text-base text-white">Kode Promo / Redeem Diskon</h3>
+              <p class="text-xs text-slate-400">Opsional — masukkan kode diskon jika ada</p>
+            </div>
+          </div>
+
+          <div class="flex gap-2">
+            <input id="checkoutPromoInput" type="text" placeholder="Contoh: HEMAT20" class="flex-1 h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm uppercase font-bold tracking-wider text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            <button onclick="applyPromoFromInput()" class="px-5 h-11 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs sm:text-sm transition shrink-0">
+              Gunakan
+            </button>
+          </div>
+          <div id="appliedPromoBadge" class="hidden items-center justify-between px-3.5 py-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-xs text-emerald-300">
+            <span id="appliedPromoText" class="font-semibold"></span>
+            <button onclick="removePromo()" class="text-rose-400 hover:underline font-bold ml-3">Hapus</button>
+          </div>
+        </div>
+
+        <!-- STEP 4: METODE PEMBAYARAN -->
+        <div class="rounded-2xl bg-brand-card border border-brand-border p-4 sm:p-6 space-y-4">
+          <div class="flex items-center gap-3 border-b border-brand-border pb-3.5">
+            <span class="w-7 h-7 rounded-lg bg-sky-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">4</span>
+            <div>
+              <h3 class="font-extrabold text-sm sm:text-base text-white">Pilih Metode Pembayaran</h3>
+              <p class="text-xs text-slate-400">Otomatis menampilkan nomor tujuan / QRIS</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            <button onclick="selectPayment('QRIS')" data-pay="QRIS" class="pay-btn p-3.5 rounded-xl border text-left transition">
+              <p class="font-extrabold text-sm text-white">QRIS</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Scan Semua E-Wallet</p>
+            </button>
+            <button onclick="selectPayment('DANA')" data-pay="DANA" class="pay-btn p-3.5 rounded-xl border text-left transition">
+              <p class="font-extrabold text-sm text-sky-400">DANA</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Transfer E-Wallet</p>
+            </button>
+            <button onclick="selectPayment('GOPAY')" data-pay="GOPAY" class="pay-btn p-3.5 rounded-xl border text-left transition">
+              <p class="font-extrabold text-sm text-emerald-400">GoPay</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Transfer E-Wallet</p>
+            </button>
+            <button onclick="selectPayment('OVO')" data-pay="OVO" class="pay-btn p-3.5 rounded-xl border text-left transition">
+              <p class="font-extrabold text-sm text-purple-400">OVO</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Transfer E-Wallet</p>
+            </button>
+          </div>
+
+          <!-- DETAIL TUJUAN PEMBAYARAN OTOMATIS -->
+          <div id="paymentInstructionBox" class="rounded-xl bg-[#0b0e17] border border-brand-border p-4"></div>
+        </div>
+
+      </div>
+
+      <!-- KOLOM KANAN (4 KOLOM): RINGKASAN PESANAN & KONFIRMASI -->
+      <div class="lg:col-span-4 lg:sticky lg:top-20 space-y-4">
+        <div class="rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4 shadow-xl">
+          <div class="flex items-center gap-3 pb-3.5 border-b border-brand-border">
+            <div id="summaryIcon" class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-xl">🔥</div>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Ringkasan Pesanan</p>
+              <h4 id="summaryServiceName" class="font-extrabold text-sm text-white">Top Up Free Fire</h4>
+            </div>
+          </div>
+
+          <div class="space-y-2.5 text-xs">
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Item Dipilih</span>
+              <span id="summaryItemName" class="font-bold text-slate-200 text-right">Belum dipilih</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Data Target</span>
+              <span id="summaryTargetData" class="font-semibold text-slate-300 text-right truncate max-w-[170px]">-</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Metode Bayar</span>
+              <span id="summaryPaymentMethod" class="font-bold text-sky-400">QRIS</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Harga Awal</span>
+              <span id="summarySubtotal" class="font-semibold text-slate-300">Rp 0</span>
+            </div>
+            <div id="summaryDiscountRow" class="hidden justify-between gap-2 text-emerald-400">
+              <span>Potongan Diskon</span>
+              <span id="summaryDiscountAmount" class="font-bold">- Rp 0</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-brand-border flex items-center justify-between">
+            <span class="text-xs font-bold text-slate-300">Total Pembayaran</span>
+            <span id="summaryTotalPrice" class="text-lg font-extrabold text-amber-400">Rp 0</span>
+          </div>
+
+          <div class="space-y-2">
+            <label class="block text-[11px] font-bold text-slate-400">Nomor WhatsApp Pembeli (Untuk Bukti/Konfirmasi)</label>
+            <input id="buyerWhatsappInput" type="tel" placeholder="08xxxxxxxxxx" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-xs text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+          </div>
+
+          <button id="submitOrderBtn" onclick="submitOrder()" class="w-full h-11 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-extrabold text-sm transition shadow-lg shadow-sky-500/20">
+            Beli Sekarang
+          </button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ADMIN PANEL DASHBOARD VIEW -->
+  <section id="adminDashboardView" class="hidden flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-6 space-y-6">
+    <div class="flex flex-wrap items-center justify-between gap-3 bg-brand-card border border-brand-border p-4 sm:p-5 rounded-2xl">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-400 text-[11px] font-bold">ADMIN MODE</span>
+          <span class="text-xs text-slate-400">fadhilnovasya8@gmail.com</span>
+        </div>
+        <h2 class="text-lg sm:text-xl font-extrabold text-white mt-1">Dashboard Admin — Dhilz Store x Joki Elite</h2>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="showStorefront()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 transition">
+          ← Lihat Toko
+        </button>
+        <button onclick="logoutAdmin()" class="px-4 py-2 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-xs font-bold text-rose-300 transition">
+          Logout
+        </button>
+      </div>
+    </div>
+
+    <!-- STATISTIK RINGKAS -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <div class="p-4 rounded-2xl bg-brand-card border border-brand-border">
+        <p class="text-xs text-slate-400">Total Pesanan</p>
+        <p id="statTotalOrders" class="text-xl font-extrabold text-white mt-1">0</p>
+      </div>
+      <div class="p-4 rounded-2xl bg-brand-card border border-brand-border">
+        <p class="text-xs text-slate-400">Pesanan Selesai</p>
+        <p id="statDoneOrders" class="text-xl font-extrabold text-emerald-400 mt-1">0</p>
+      </div>
+      <div class="p-4 rounded-2xl bg-brand-card border border-brand-border">
+        <p class="text-xs text-slate-400">Omzet Selesai</p>
+        <p id="statRevenue" class="text-xl font-extrabold text-amber-400 mt-1">Rp 0</p>
+      </div>
+      <div class="p-4 rounded-2xl bg-brand-card border border-brand-border">
+        <p class="text-xs text-slate-400">Kode Diskon Aktif</p>
+        <p id="statActivePromos" class="text-xl font-extrabold text-sky-400 mt-1">0</p>
+      </div>
+    </div>
+
+    <!-- NAVIGASI TAB ADMIN -->
+    <div class="flex overflow-x-auto gap-2 pb-1">
+      <button onclick="switchAdminTab('status')" data-admintab="status" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition">
+        1. Monitor Status Layanan
+      </button>
+      <button onclick="switchAdminTab('orders')" data-admintab="orders" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition">
+        2. Daftar Pesanan
+      </button>
+      <button onclick="switchAdminTab('promos')" data-admintab="promos" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition">
+        3. Create Code Diskon
+      </button>
+      <button onclick="switchAdminTab('products')" data-admintab="products" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition">
+        4. Kelola Harga & Paket
+      </button>
+      <button onclick="switchAdminTab('payment')" data-admintab="payment" class="admin-tab-btn px-4 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition">
+        5. Pembayaran & Upload QR
+      </button>
+    </div>
+
+    <!-- TAB 1: MONITOR STATUS PER 1 LAYANAN UTAMA -->
+    <div id="adminTab-status" class="admin-tab-panel space-y-4">
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="font-extrabold text-base text-white">Monitor Status per 1 Layanan Utama</h3>
+            <p class="text-xs text-slate-400">Ubah status masing-masing layanan utama menjadi Normal atau Error/Maintenance.</p>
+          </div>
+          <button onclick="resetAllServiceStatus()" class="px-3.5 py-2 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold hover:bg-emerald-500/25 transition">
+            Set Semua Layanan Normal
+          </button>
+        </div>
+        <div id="adminServiceStatusList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: DAFTAR PESANAN -->
+    <div id="adminTab-orders" class="admin-tab-panel hidden space-y-4">
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+        <h3 class="font-extrabold text-base text-white">Daftar Transaksi Masuk</h3>
+        <div id="adminOrdersList" class="space-y-3"></div>
+      </div>
+    </div>
+
+    <!-- TAB 3: CREATE CODE DISKON (10% - 100%) -->
+    <div id="adminTab-promos" class="admin-tab-panel hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-5 rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+          <h3 class="font-extrabold text-base text-white">Buat Kode Diskon Baru</h3>
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-300 mb-1">Kode Promo</label>
+              <input id="newPromoCode" type="text" placeholder="Contoh: FF100DISKON" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-white uppercase font-bold focus:outline-none focus:border-sky-400" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-300 mb-1">Berlaku Untuk Layanan</label>
+              <select id="newPromoService" onchange="populatePromoItemOptions()" class="w-full h-10 px-3 rounded-xl bg-[#0b0e17] border border-brand-border text-white focus:outline-none focus:border-sky-400"></select>
+            </div>
+            <div>
+              <label class="block font-bold text-slate-300 mb-1">Spesifik Paket / Nominal (Opsional)</label>
+              <select id="newPromoItem" class="w-full h-10 px-3 rounded-xl bg-[#0b0e17] border border-brand-border text-white focus:outline-none focus:border-sky-400">
+                <option value="ALL">Semua Paket di Layanan Ini</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-bold text-slate-300 mb-1">Persentase Diskon (10% - 100%)</label>
+              <select id="newPromoPercent" class="w-full h-10 px-3 rounded-xl bg-[#0b0e17] border border-brand-border text-white font-bold focus:outline-none focus:border-sky-400">
+                <option value="10">10%</option>
+                <option value="20">20%</option>
+                <option value="30">30%</option>
+                <option value="40">40%</option>
+                <option value="50">50%</option>
+                <option value="60">60%</option>
+                <option value="70">70%</option>
+                <option value="80">80%</option>
+                <option value="90">90%</option>
+                <option value="100">100% (Gratis)</option>
+              </select>
+            </div>
+            <button onclick="createPromoCode()" class="w-full h-10 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold transition">
+              + Simpan Kode Diskon
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+          <h3 class="font-extrabold text-base text-white">Daftar Kode Diskon Tersimpan</h3>
+          <div id="adminPromoList" class="space-y-2.5"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: KELOLA HARGA & PAKET -->
+    <div id="adminTab-products" class="admin-tab-panel hidden space-y-4">
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-extrabold text-base text-white">Kelola Daftar Harga & Paket</h3>
+            <p class="text-xs text-slate-400">Tambah atau ubah nominal & harga layanan</p>
+          </div>
+          <select id="adminProductFilter" onchange="renderAdminProducts()" class="h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-xs font-bold text-white">
+            <option value="topup_ff">Top Up Free Fire</option>
+            <option value="topup_ml">Top Up Mobile Legends</option>
+            <option value="joki_ff">Joki Game Free Fire</option>
+            <option value="joki_kontak">Joki Kontak</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 bg-[#0b0e17] p-3.5 rounded-xl border border-brand-border">
+          <input id="addItemName" type="text" placeholder="Nama Paket (misal: 140 Diamonds)" class="h-10 px-3 rounded-lg bg-brand-card border border-brand-border text-xs text-white" />
+          <input id="addItemPrice" type="number" placeholder="Harga (misal: 18500)" class="h-10 px-3 rounded-lg bg-brand-card border border-brand-border text-xs text-white" />
+          <button onclick="addProductItem()" class="h-10 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs transition">+ Tambah Paket</button>
+        </div>
+
+        <div id="adminProductList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+    </div>
+
+    <!-- TAB 5: PEMBAYARAN, STATUS METODE & UPLOAD QR -->
+    <div id="adminTab-payment" class="admin-tab-panel hidden space-y-5">
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="font-extrabold text-base text-white">Kontrol Status Metode Pembayaran</h3>
+            <p class="text-xs text-slate-400">Atur tiap metode (QRIS, DANA, GoPay, OVO) menjadi Normal, Error, Maintenance, atau Tidak Tersedia Sementara.</p>
+          </div>
+          <button onclick="resetAllPaymentStatus()" class="px-3.5 py-2 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold hover:bg-emerald-500/25 transition">
+            Set Semua Pembayaran Normal
+          </button>
+        </div>
+        <div id="adminPaymentStatusGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+          <h3 class="font-extrabold text-base text-white">Nomor E-Wallet Otomatis</h3>
+          <div class="space-y-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-300 mb-1">Nomor DANA / GoPay / OVO</label>
+              <input id="adminEwalletInput" type="text" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-white font-bold" />
+            </div>
+            <div>
+              <label class="block font-bold text-slate-300 mb-1">Atas Nama Pemilik Rekening</label>
+              <input id="adminOwnerNameInput" type="text" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-white font-bold" />
+            </div>
+            <button onclick="savePaymentConfig()" class="px-5 h-10 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold transition">
+              Simpan Pengaturan Nomor
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-brand-card border border-brand-border p-5 space-y-4">
+          <h3 class="font-extrabold text-base text-white">Upload / Atur Gambar QRIS</h3>
+          <p class="text-xs text-slate-400">Gambar QRIS ini akan otomatis tampil ke pembeli saat memilih pembayaran QRIS.</p>
+          <input type="file" accept="image/*" onchange="handleQrFileUpload(event)" class="block w-full text-xs text-slate-300 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-sky-500 file:text-slate-950 hover:file:bg-sky-400" />
+          <div class="pt-2">
+            <p class="text-xs font-bold text-slate-400 mb-2">Pratinjau QRIS Saat Ini:</p>
+            <div id="adminQrPreviewBox" class="w-48 h-48 rounded-xl bg-[#0b0e17] border border-brand-border flex items-center justify-center overflow-hidden p-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-brand-border bg-[#090c14] py-6 px-4 mt-12">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <p>© 2026 <strong class="text-slate-200">Dhilz Store x Joki Elite</strong>. Layanan Top Up & Joki Terpercaya.</p>
+      <div class="flex items-center gap-4">
+        <button onclick="openTrackModal()" class="hover:text-sky-400 transition">Lacak Pesanan</button>
+        <button onclick="openCloudSyncModal()" class="hover:text-sky-400 transition">Cloud Sync</button>
+        <button onclick="openRedeemModal()" class="hover:text-sky-400 transition">Redeem Kode</button>
+        <button onclick="openAdminGate()" class="text-slate-500 hover:text-sky-400 transition">Admin Panel</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: LOGIN ADMIN -->
+  <div id="adminLoginModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="w-full max-w-sm rounded-2xl bg-brand-card border border-brand-border p-6 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="font-extrabold text-base text-white">Login Admin Panel</h3>
+        <button onclick="closeModal('adminLoginModal')" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <form onsubmit="handleAdminLogin(event)" class="space-y-3 text-xs">
+        <div>
+          <label class="block font-bold text-slate-300 mb-1">Email Admin</label>
+          <input id="adminEmailInput" type="email" required placeholder="Masukkan Gmail Admin" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-white focus:outline-none focus:border-sky-400" />
+        </div>
+        <div>
+          <label class="block font-bold text-slate-300 mb-1">Password</label>
+          <input id="adminPasswordInput" type="password" required placeholder="••••••••" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-white focus:outline-none focus:border-sky-400" />
+        </div>
+        <p id="adminLoginError" class="hidden text-rose-400 font-semibold">Email atau password salah!</p>
+        <button type="submit" class="w-full h-10 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold transition">
+          Masuk Dashboard
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: REDEEM KODE DISKON -->
+  <div id="redeemModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-2xl bg-brand-card border border-brand-border p-6 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="font-extrabold text-base text-white">🎟️ Redeem Kode Diskon</h3>
+        <button onclick="closeModal('redeemModal')" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <p class="text-xs text-slate-400">Masukkan kode promo dari Admin untuk mendapatkan potongan harga hingga 100%.</p>
+      <div class="flex gap-2">
+        <input id="modalRedeemInput" type="text" placeholder="MASUKKAN KODE" class="flex-1 h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm uppercase font-extrabold text-white focus:outline-none focus:border-amber-400" />
+        <button onclick="redeemFromModal()" class="px-5 h-11 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs transition">
+          Klaim
+        </button>
+      </div>
+      <div id="modalRedeemFeedback" class="text-xs"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: CEK / LACAK PESANAN -->
+  <div id="trackModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="w-full max-w-lg rounded-2xl bg-brand-card border border-brand-border p-6 space-y-4 shadow-2xl max-h-[85vh] flex flex-col">
+      <div class="flex items-center justify-between">
+        <h3 class="font-extrabold text-base text-white">🔍 Lacak Status Pesanan</h3>
+        <button onclick="closeModal('trackModal')" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <div class="flex gap-2">
+        <input id="trackSearchInput" oninput="renderTrackResults()" type="text" placeholder="Cari ID Order (DS-...) atau Nomor WA..." class="flex-1 h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-xs text-white focus:outline-none focus:border-sky-400" />
+      </div>
+      <div id="trackResultsList" class="flex-1 overflow-y-auto space-y-2.5 pr-1"></div>
+    </div>
+  </div>
+
+  
+  <!-- MODAL: PENGATURAN CLOUD SYNC (OPSIONAL - 1 FILE HTML) -->
+  <div id="cloudSyncModal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="w-full max-w-lg rounded-2xl bg-brand-card border border-brand-border p-6 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-brand-border pb-3">
+        <div>
+          <h3 class="font-extrabold text-base text-white">☁️ Koneksi Penyimpanan Cloud (Lintas HP)</h3>
+          <p class="text-[11px] text-slate-400">Opsional: hubungkan 1 file HTML ini ke endpoint JSON Cloud gratis agar data tersinkron di semua HP.</p>
+        </div>
+        <button onclick="closeModal('cloudSyncModal')" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+
+      <div class="space-y-3 text-xs">
+        <div>
+          <label class="block font-bold text-slate-300 mb-1">Cloud Bin / REST Endpoint URL (GET & PUT JSON)</label>
+          <input id="cloudEndpointInput" type="url" placeholder="https://api.jsonbin.io/v3/b/YOUR_BIN_ID" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-white focus:outline-none focus:border-sky-400" />
+        </div>
+        <div>
+          <label class="block font-bold text-slate-300 mb-1">API Key / Secret Header (Opsional)</label>
+          <input id="cloudApiKeyInput" type="password" placeholder="Masukkan X-Master-Key atau API Key jika diperlukan" class="w-full h-10 px-3.5 rounded-xl bg-[#0b0e17] border border-brand-border text-white focus:outline-none focus:border-sky-400" />
+        </div>
+        <div class="p-3 rounded-xl bg-[#0b0e17] border border-brand-border text-[11px] text-slate-400 space-y-1">
+          <p class="font-bold text-slate-200">Cara kerja tanpa server sendiri:</p>
+          <p>1. Upload file HTML ini saja ke hosting gratis (Netlify Drop, GitHub Pages, dll).</p>
+          <p>2. Jika diisi URL Cloud JSON, perubahan harga, status layanan, promo, dan pesanan otomatis tersinkron ke semua HP yang membuka link web kamu.</p>
+          <p>3. Jika dikosongkan, tetap berjalan normal di perangkat masing-masing.</p>
+        </div>
+        <p id="cloudSyncStatusText" class="text-[11px] font-semibold text-sky-400"></p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <button onclick="saveCloudConfig()" class="px-4 h-10 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold transition">
+            Simpan & Sinkronkan Sekarang
+          </button>
+          <button onclick="clearCloudConfig()" class="px-4 h-10 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold transition">
+            Kosongkan Cloud
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: INVOICE PEMBAYARAN SUKSES -->
+  <div id="invoiceModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-2xl bg-brand-card border border-brand-border p-6 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="text-center space-y-1">
+        <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto text-xl font-extrabold">✓</div>
+        <h3 class="font-extrabold text-base text-white">Pesanan Berhasil Dibuat!</h3>
+        <p id="invOrderId" class="text-xs font-mono font-bold text-sky-400">DS-000000</p>
+      </div>
+      <div id="invoiceDetailsBox" class="rounded-xl bg-[#0b0e17] border border-brand-border p-4 space-y-2.5 text-xs"></div>
+      <button onclick="closeModal('invoiceModal')" class="w-full h-10 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs transition">
+        Selesai & Tutup
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const ADMIN_EMAIL = 'fadhilnovasya8@gmail.com';
+    const ADMIN_PASS = '08112012';
+    const STORAGE_KEY = 'dhilz_store_v3_state';
+
+    const DEFAULT_SERVICES = {
+      topup_ff: {
+        id: 'topup_ff',
+        name: 'Top Up Free Fire',
+        shortName: 'Top Up FF',
+        icon: '🔥',
+        status: 'normal',
+        errorReason: '',
+        items: [
+          { id: 'ff_5', name: '5 Diamonds', price: 1000 },
+          { id: 'ff_12', name: '12 Diamonds', price: 2000 },
+          { id: 'ff_50', name: '50 Diamonds', price: 7500 },
+          { id: 'ff_70', name: '70 Diamonds', price: 10000 },
+          { id: 'ff_100', name: '100 Diamonds', price: 14500 },
+          { id: 'ff_140', name: '140 Diamonds', price: 19500 },
+          { id: 'ff_210', name: '210 Diamonds', price: 29000 },
+          { id: 'ff_355', name: '355 Diamonds', price: 48500 },
+          { id: 'ff_500', name: '500 Diamonds', price: 68000 },
+          { id: 'ff_720', name: '720 Diamonds', price: 96500 },
+          { id: 'ff_1000', name: '1000 Diamonds', price: 134000 },
+          { id: 'ff_1450', name: '1450 Diamonds', price: 192000 },
+          { id: 'ff_2180', name: '2180 Diamonds', price: 288000 },
+          { id: 'ff_mm', name: 'Membership Mingguan', price: 29500 },
+          { id: 'ff_mb', name: 'Membership Bulanan', price: 88000 },
+          { id: 'ff_lvl', name: 'Level Up Pass', price: 15500 }
+        ]
+      },
+      topup_ml: {
+        id: 'topup_ml',
+        name: 'Top Up Mobile Legends',
+        shortName: 'Top Up ML',
+        icon: '⚔️',
+        status: 'normal',
+        errorReason: '',
+        items: [
+          { id: 'ml_3', name: '3 Diamonds', price: 1200 },
+          { id: 'ml_5', name: '5 Diamonds', price: 1600 },
+          { id: 'ml_12', name: '12 Diamonds (11+1)', price: 3600 },
+          { id: 'ml_19', name: '19 Diamonds (17+2)', price: 5600 },
+          { id: 'ml_28', name: '28 Diamonds (25+3)', price: 8000 },
+          { id: 'ml_44', name: '44 Diamonds (40+4)', price: 12000 },
+          { id: 'ml_59', name: '59 Diamonds (53+6)', price: 16000 },
+          { id: 'ml_85', name: '85 Diamonds (77+8)', price: 22500 },
+          { id: 'ml_170', name: '170 Diamonds (154+16)', price: 44500 },
+          { id: 'ml_240', name: '240 Diamonds (217+23)', price: 62500 },
+          { id: 'ml_296', name: '296 Diamonds (256+40)', price: 77000 },
+          { id: 'ml_408', name: '408 Diamonds (367+41)', price: 105000 },
+          { id: 'ml_568', name: '568 Diamonds (503+65)', price: 145000 },
+          { id: 'ml_875', name: '875 Diamonds (774+101)', price: 222000 },
+          { id: 'ml_2010', name: '2010 Diamonds (1708+302)', price: 495000 },
+          { id: 'ml_wdp', name: 'Weekly Diamond Pass', price: 27500 }
+        ]
+      },
+      joki_ff: {
+        id: 'joki_ff',
+        name: 'Joki Game Free Fire',
+        shortName: 'Joki FF',
+        icon: '🏆',
+        status: 'normal',
+        errorReason: '',
+        items: [
+          { id: 'jff_bronze_gold', name: 'Bronze → Gold (BR/CS)', price: 10000 },
+          { id: 'jff_gold_plat', name: 'Gold → Platinum (BR/CS)', price: 15000 },
+          { id: 'jff_plat_dia', name: 'Platinum → Diamond (BR/CS)', price: 25000 },
+          { id: 'jff_dia_heroic', name: 'Diamond → Heroic (BR/CS)', price: 40000 },
+          { id: 'jff_heroic_master', name: 'Heroic → Master (BR/CS)', price: 65000 },
+          { id: 'jff_master_gm', name: 'Master → Grandmaster', price: 120000 },
+          { id: 'jff_booyah5', name: 'Paket 5x Booyah Ranked', price: 20000 }
+        ]
+      },
+      joki_kontak: {
+        id: 'joki_kontak',
+        name: 'Joki Kontak',
+        shortName: 'Joki Kontak',
+        icon: '📲',
+        status: 'normal',
+        errorReason: '',
+        items: [
+          { id: 'jk_1w', name: 'Joki Kontak 1 Minggu', price: 2000 },
+          { id: 'jk_2w', name: 'Joki Kontak 2 Minggu', price: 4000 },
+          { id: 'jk_5w', name: 'Joki Kontak 5 Minggu', price: 8000 },
+          { id: 'jk_2m', name: 'Joki Kontak 2 Bulan', price: 14000 },
+          { id: 'jk_perm', name: 'Joki Kontak Permanen', price: 20000 }
+        ]
+      }
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          parsed.payment = parsed.payment || {};
+          parsed.payment.ewalletNumber = parsed.payment.ewalletNumber || '083138606826';
+          parsed.payment.ownerName = parsed.payment.ownerName || 'Dhilz Store x Joki Elite';
+          parsed.payment.qrisImage = parsed.payment.qrisImage || '';
+          parsed.payment.methods = Object.assign({
+            QRIS: { status: 'normal', reason: '' },
+            DANA: { status: 'normal', reason: '' },
+            GOPAY: { status: 'normal', reason: '' },
+            OVO: { status: 'normal', reason: '' }
+          }, parsed.payment.methods || {});
+          parsed.adminSecurity = Object.assign({
+            email: 'fadhilnovasya8@gmail.com',
+            verifiedEmail: true,
+            otpRequired: true
+          }, parsed.adminSecurity || {});
+          return parsed;
+        }
+      } catch (e) {}
+      return {
+        services: DEFAULT_SERVICES,
+        promos: [
+          { code: 'ELITE10', serviceId: 'topup_ff', itemId: 'ALL', percent: 10 }
+        ],
+        orders: [],
+        payment: {
+          ewalletNumber: '083138606826',
+          ownerName: 'Dhilz Store x Joki Elite',
+          qrisImage: '',
+          methods: {
+            QRIS: { status: 'normal', reason: '' },
+            DANA: { status: 'normal', reason: '' },
+            GOPAY: { status: 'normal', reason: '' },
+            OVO: { status: 'normal', reason: '' }
+          }
+        },
+        adminSecurity: {
+          email: 'fadhilnovasya8@gmail.com',
+          verifiedEmail: true,
+          otpRequired: true
+        }
+      };
+    }
+
+    const API_BASE = window.location.origin.startsWith('http') ? window.location.origin : '';
+    let adminAuthToken = sessionStorage.getItem('dhilz_admin_token') || '';
+
+    let appState = loadState();
+    let activeServiceId = 'topup_ff';
+    let selectedItemId = null;
+    let selectedPayment = 'QRIS';
+    let appliedPromo = null;
+    let searchQuery = '';
+    let isAdminLoggedIn = Boolean(adminAuthToken) || sessionStorage.getItem('dhilz_admin_auth') === '1';
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      refreshAllUI();
+    }
+
+    async function syncFromServer() {
+      if (!API_BASE) return;
+      try {
+        const res = await fetch(`${API_BASE}/api/state`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && data.ok && data.state) {
+          appState = Object.assign(appState, data.state);
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+          refreshAllUI();
+        }
+      } catch (e) {
+        // Fallback ke localStorage jika dijalankan offline tanpa server
+      }
+    }
+
+    async function adminApiRequest(endpoint, method = 'POST', payload = null) {
+      if (!API_BASE || !adminAuthToken) return null;
+      const res = await fetch(`${API_BASE}${endpoint}`, {
+        method,
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${adminAuthToken}`
+        },
+        body: payload ? JSON.stringify(payload) : undefined
+      });
+      const data = await res.json();
+      if (data && data.ok && data.state) {
+        appState = data.state;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+        refreshAllUI();
+      }
+      return data;
+    }
+
+    function formatRupiah(num) {
+      return 'Rp ' + Number(num || 0).toLocaleString('id-ID');
+    }
+
+    // DRAWER MENU GARIS 3
+    function toggleDrawer(open) {
+      const drawer = document.getElementById('sideDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
+      if (open) {
+        backdrop.classList.remove('hidden');
+        setTimeout(() => backdrop.classList.remove('opacity-0'), 10);
+        drawer.classList.remove('-translate-x-full');
+      } else {
+        drawer.classList.add('-translate-x-full');
+        backdrop.classList.add('opacity-0');
+        setTimeout(() => backdrop.classList.add('hidden'), 250);
+      }
+    }
+
+    function navigateSection(target) {
+      toggleDrawer(false);
+      showStorefront();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectService(serviceId) {
+      activeServiceId = serviceId;
+      selectedItemId = null;
+      appliedPromo = null;
+      document.getElementById('checkoutPromoInput').value = '';
+      toggleDrawer(false);
+      showStorefront();
+      refreshAllUI();
+    }
+
+    function handleQuickSearch(val) {
+      searchQuery = val.trim().toLowerCase();
+      renderItemsGrid();
+    }
+
+    function refreshAllUI() {
+      renderSystemStatusBanner();
+      renderDrawerServices();
+      renderServiceCards();
+      renderStep1Fields();
+      renderItemsGrid();
+      renderPaymentBox();
+      renderOrderSummary();
+      document.getElementById('drawerAdminLabel').textContent = isAdminLoggedIn ? 'Buka Dashboard Admin' : 'Login Admin Panel';
+      if (isAdminLoggedIn && !document.getElementById('adminDashboardView').classList.contains('hidden')) {
+        renderAdminDashboard();
+      }
+    }
+
+    function renderSystemStatusBanner() {
+      const services = Object.values(appState.services);
+      const errorServices = services.filter(s => s.status === 'error');
+      const headerBadge = document.getElementById('headerSystemBadge');
+      const banner = document.getElementById('maintenanceAlertBanner');
+      const alertText = document.getElementById('maintenanceAlertText');
+
+      if (errorServices.length === 0) {
+        headerBadge.className = 'hidden sm:flex items-center gap-1.5 px-3 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold';
+        headerBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span><span>Semua Normal</span>';
+        banner.classList.add('hidden');
+      } else {
+        headerBadge.className = 'hidden sm:flex items-center gap-1.5 px-3 h-9 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-400 text-xs font-semibold';
+        headerBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-rose-400 animate-ping"></span><span>${errorServices.length} Layanan Gangguan</span>`;
+        banner.classList.remove('hidden');
+        alertText.textContent = errorServices.map(s => `${s.name} (${s.errorReason || 'Sedang Maintenance'})`).join(' • ');
+      }
+    }
+
+    function renderDrawerServices() {
+      const container = document.getElementById('drawerServiceList');
+      container.innerHTML = Object.values(appState.services).map(s => {
+        const active = s.id === activeServiceId;
+        const isErr = s.status === 'error';
+        return `
+          <button onclick="selectService('${s.id}')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-bold transition ${active ? 'bg-sky-500/15 text-sky-400 border border-sky-500/30' : 'text-slate-300 hover:bg-slate-800/70'}">
+            <span class="flex items-center gap-2.5">
+              <span>${s.icon}</span>
+              <span>${s.name}</span>
+            </span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] ${isErr ? 'bg-rose-500/20 text-rose-400' : 'bg-emerald-500/20 text-emerald-400'}">
+              ${isErr ? 'Error' : 'Aktif'}
+            </span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderServiceCards() {
+      const container = document.getElementById('serviceSelectorGrid');
+      container.innerHTML = Object.values(appState.services).map(s => {
+        const active = s.id === activeServiceId;
+        const isErr = s.status === 'error';
+        return `
+          <button onclick="selectService('${s.id}')" class="p-3.5 sm:p-4 rounded-2xl border text-left transition relative overflow-hidden ${active ? 'bg-sky-500/10 border-sky-400 shadow-lg shadow-sky-500/10' : 'bg-brand-card border-brand-border hover:border-slate-600'}">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-2xl">${s.icon}</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold ${isErr ? 'bg-rose-500/20 text-rose-400 border border-rose-500/30' : 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30'}">
+                ${isErr ? 'MAINTENANCE' : 'NORMAL'}
+              </span>
+            </div>
+            <p class="font-extrabold text-xs sm:text-sm text-white">${s.name}</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">${s.items.length} Paket Pilihan</p>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderStep1Fields() {
+      const service = appState.services[activeServiceId];
+      const title = document.getElementById('step1Title');
+      const subtitle = document.getElementById('step1Subtitle');
+      const fieldsBox = document.getElementById('step1FormFields');
+      const errNotice = document.getElementById('serviceErrorNotice');
+      const errReason = document.getElementById('serviceErrorReason');
+
+      if (service.status === 'error') {
+        errNotice.classList.remove('hidden');
+        errReason.textContent = service.errorReason || 'Layanan ini sedang mengalami gangguan / maintenance sementara.';
+      } else {
+        errNotice.classList.add('hidden');
+      }
+
+      if (activeServiceId === 'topup_ff') {
+        title.textContent = 'Masukkan User ID Free Fire';
+        subtitle.textContent = 'Contoh: 123456789 (Cek di profil pojok kiri atas game)';
+        fieldsBox.innerHTML = `
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">User ID (Player ID)</label>
+            <input id="targetField1" oninput="renderOrderSummary()" type="text" placeholder="Masukkan User ID Free Fire" class="w-full h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+          </div>
+        `;
+      } else if (activeServiceId === 'topup_ml') {
+        title.textContent = 'Masukkan User ID & Zone ID Mobile Legends';
+        subtitle.textContent = 'Contoh: User ID 12345678 dan Zone ID (1234)';
+        fieldsBox.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">User ID</label>
+              <input id="targetField1" oninput="renderOrderSummary()" type="text" placeholder="Masukkan User ID" class="w-full h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Zone ID</label>
+              <input id="targetField2" oninput="renderOrderSummary()" type="text" placeholder="(1234)" class="w-full h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            </div>
+          </div>
+        `;
+      } else if (activeServiceId === 'joki_ff') {
+        title.textContent = 'Data Login Akun Free Fire (Joki)';
+        subtitle.textContent = 'Data dijaga kerahasiaannya & diproses oleh tim Joki Elite';
+        fieldsBox.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Login Via & Email/No HP</label>
+              <input id="targetField1" oninput="renderOrderSummary()" type="text" placeholder="Contoh: FB / Gmail / VK" class="w-full h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Password Akun</label>
+              <input id="targetField2" oninput="renderOrderSummary()" type="text" placeholder="Password login akun" class="w-full h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1.5">Catatan / Request (Opsional)</label>
+            <input id="targetField3" oninput="renderOrderSummary()" type="text" placeholder="Contoh: Push CS Ranked, Nickname..." class="w-full h-10 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-xs text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+          </div>
+        `;
+      } else if (activeServiceId === 'joki_kontak') {
+        title.textContent = 'Data Nomor & Nama Save (Joki Kontak)';
+        subtitle.textContent = 'Format otomatis: no:08xxxxxxxxx sv:DhilzStoreXJokiElite';
+        fieldsBox.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Nomor WhatsApp Target</label>
+              <input id="targetField1" oninput="updateJokiKontakPreview()" type="tel" placeholder="08xxxxxxxxx" class="w-full h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 mb-1.5">Nama Save Kontak (sv)</label>
+              <input id="targetField2" oninput="updateJokiKontakPreview()" type="text" placeholder="DhilzStoreXJokiElite" class="w-full h-11 px-4 rounded-xl bg-[#0b0e17] border border-brand-border text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-400" />
+            </div>
+          </div>
+          <div class="p-3 rounded-xl bg-[#0b0e17] border border-sky-500/30 flex items-center justify-between text-xs">
+            <span class="text-slate-400">Preview Format:</span>
+            <code id="jokiKontakFormatPreview" class="font-mono font-bold text-sky-400">no:08xxxxxxxxx sv:DhilzStoreXJokiElite</code>
+          </div>
+        `;
+      }
+    }
+
+    function updateJokiKontakPreview() {
+      const no = (document.getElementById('targetField1')?.value || '').trim() || '08xxxxxxxxx';
+      const sv = (document.getElementById('targetField2')?.value || '').trim() || 'DhilzStoreXJokiElite';
+      const preview = document.getElementById('jokiKontakFormatPreview');
+      if (preview) preview.textContent = `no:${no} sv:${sv}`;
+      renderOrderSummary();
+    }
+
+    function renderItemsGrid() {
+      const service = appState.services[activeServiceId];
+      document.getElementById('step2Title').textContent = activeServiceId.startsWith('topup') ? 'Pilih Nominal Top Up' : 'Pilih Paket Layanan';
+      const container = document.getElementById('itemsGrid');
+      const filtered = service.items.filter(item => item.name.toLowerCase().includes(searchQuery));
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="col-span-full py-8 text-center text-xs text-slate-400">Item tidak ditemukan.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const isSelected = item.id === selectedItemId;
+        const disabled = service.status === 'error';
+        return `
+          <button onclick="selectItem('${item.id}')" ${disabled ? 'disabled' : ''} class="p-3.5 rounded-xl border text-left transition flex flex-col justify-between gap-2 ${disabled ? 'opacity-50 cursor-not-allowed bg-[#0b0e17] border-brand-border' : isSelected ? 'bg-sky-500/15 border-sky-400 shadow-md shadow-sky-500/10' : 'bg-[#0b0e17] border-brand-border hover:border-slate-600'}">
+            <span class="font-bold text-xs sm:text-sm text-white leading-snug">${item.name}</span>
+            <span class="font-extrabold text-xs sm:text-sm text-amber-400">${formatRupiah(item.price)}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectItem(itemId) {
+      selectedItemId = itemId;
+      if (appliedPromo && appliedPromo.itemId !== 'ALL' && appliedPromo.itemId !== itemId) {
+        appliedPromo = null;
+        document.getElementById('appliedPromoBadge').classList.add('hidden');
+      }
+      renderItemsGrid();
+      renderOrderSummary();
+    }
+
+    function selectPayment(method) {
+      selectedPayment = method;
+      renderPaymentBox();
+      renderOrderSummary();
+    }
+
+    function renderPaymentBox() {
+      document.querySelectorAll('.pay-btn').forEach(btn => {
+        const active = btn.dataset.pay === selectedPayment;
+        btn.className = `pay-btn p-3.5 rounded-xl border text-left transition ${active ? 'bg-sky-500/15 border-sky-400' : 'bg-[#0b0e17] border-brand-border hover:border-slate-600'}`;
+      });
+
+      const box = document.getElementById('paymentInstructionBox');
+      const num = appState.payment.ewalletNumber || '083138606826';
+      const owner = appState.payment.ownerName || 'Dhilz Store x Joki Elite';
+
+      if (selectedPayment === 'QRIS') {
+        const qrImg = appState.payment.qrisImage;
+        box.innerHTML = `
+          <div class="flex flex-col sm:flex-row items-center gap-4">
+            <div class="w-36 h-36 rounded-xl bg-white p-2 flex items-center justify-center shrink-0 overflow-hidden">
+              ${qrImg
+                ? `<img src="${qrImg}" alt="QRIS Pembayaran" class="w-full h-full object-contain" />`
+                : `<div class="text-center text-slate-800 text-[11px] font-bold px-2">QRIS Belum Diupload Admin.<br/>Gunakan DANA / GoPay / OVO: ${num}</div>`
+              }
+            </div>
+            <div class="space-y-1.5 text-xs text-center sm:text-left">
+              <p class="font-extrabold text-white text-sm">Scan QRIS (${owner})</p>
+              <p class="text-slate-400">Mendukung pembayaran lewat DANA, GoPay, OVO, ShopeePay, dan Mobile Banking.</p>
+              <p class="text-sky-400 font-semibold">Alternatif E-Wallet: ${num}</p>
+            </div>
+          </div>
+        `;
+      } else {
+        box.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p class="text-[11px] font-bold text-slate-400">Nomor Tujuan ${selectedPayment} (${owner})</p>
+              <p class="text-lg font-extrabold font-mono text-white tracking-wider mt-0.5">${num}</p>
+            </div>
+            <button onclick="copyText('${num}')" class="px-4 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/40 text-sky-300 text-xs font-extrabold transition">
+              📋 Salin Nomor
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function copyText(text) {
+      navigator.clipboard?.writeText(text);
+      alert('Nomor ' + text + ' berhasil disalin!');
+    }
+
+    function getTargetSummary() {
+      const f1 = (document.getElementById('targetField1')?.value || '').trim();
+      const f2 = (document.getElementById('targetField2')?.value || '').trim();
+      if (activeServiceId === 'topup_ff') return f1 ? `ID: ${f1}` : '-';
+      if (activeServiceId === 'topup_ml') return f1 ? `${f1} (${f2 || '-'})` : '-';
+      if (activeServiceId === 'joki_ff') return f1 ? `${f1}` : '-';
+      if (activeServiceId === 'joki_kontak') {
+        if (!f1 && !f2) return '-';
+        return `no:${f1 || '08xxxxxxxxx'} sv:${f2 || 'DhilzStoreXJokiElite'}`;
+      }
+      return '-';
+    }
+
+    function renderOrderSummary() {
+      const service = appState.services[activeServiceId];
+      const item = service.items.find(i => i.id === selectedItemId);
+
+      document.getElementById('summaryIcon').textContent = service.icon;
+      document.getElementById('summaryServiceName').textContent = service.name;
+      document.getElementById('summaryItemName').textContent = item ? item.name : 'Belum dipilih';
+      document.getElementById('summaryTargetData').textContent = getTargetSummary();
+      document.getElementById('summaryPaymentMethod').textContent = selectedPayment;
+
+      const subtotal = item ? item.price : 0;
+      let discount = 0;
+      if (item && appliedPromo) {
+        discount = Math.round(subtotal * (appliedPromo.percent / 100));
+      }
+      const total = Math.max(0, subtotal - discount);
+
+      document.getElementById('summarySubtotal').textContent = formatRupiah(subtotal);
+      const discRow = document.getElementById('summaryDiscountRow');
+      if (discount > 0) {
+        discRow.classList.remove('hidden');
+        discRow.classList.add('flex');
+        document.getElementById('summaryDiscountAmount').textContent = '- ' + formatRupiah(discount);
+      } else {
+        discRow.classList.add('hidden');
+        discRow.classList.remove('flex');
+      }
+      document.getElementById('summaryTotalPrice').textContent = formatRupiah(total);
+
+      const submitBtn = document.getElementById('submitOrderBtn');
+      if (service.status === 'error') {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Layanan Sedang Maintenance';
+        submitBtn.className = 'w-full h-11 rounded-xl bg-rose-500/20 border border-rose-500/30 text-rose-300 font-extrabold text-xs cursor-not-allowed';
+      } else {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Beli Sekarang';
+        submitBtn.className = 'w-full h-11 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white font-extrabold text-sm transition shadow-lg shadow-sky-500/20';
+      }
+    }
+
+    // PROMO & REDEEM
+    function validateAndApplyCode(rawCode) {
+      const code = rawCode.trim().toUpperCase();
+      if (!code) return { ok: false, msg: 'Masukkan kode diskon terlebih dahulu.' };
+      const found = appState.promos.find(p => p.code === code);
+      if (!found) return { ok: false, msg: 'Kode diskon tidak ditemukan atau sudah tidak berlaku.' };
+
+      if (found.serviceId !== activeServiceId) {
+        activeServiceId = found.serviceId;
+        selectedItemId = found.itemId !== 'ALL' ? found.itemId : null;
+        refreshAllUI();
+      } else if (found.itemId !== 'ALL' && selectedItemId !== found.itemId) {
+        selectedItemId = found.itemId;
+        renderItemsGrid();
+      }
+
+      appliedPromo = found;
+      const badge = document.getElementById('appliedPromoBadge');
+      badge.classList.remove('hidden');
+      badge.classList.add('flex');
+      document.getElementById('appliedPromoText').textContent = `Kode ${found.code} aktif! Diskon ${found.percent}%`;
+      document.getElementById('checkoutPromoInput').value = found.code;
+      renderOrderSummary();
+      return { ok: true, msg: `Berhasil klaim kode ${found.code} (Diskon ${found.percent}%) untuk ${appState.services[found.serviceId].name}!` };
+    }
+
+    function applyPromoFromInput() {
+      const res = validateAndApplyCode(document.getElementById('checkoutPromoInput').value);
+      if (!res.ok) alert(res.msg);
+    }
+
+    function removePromo() {
+      appliedPromo = null;
+      document.getElementById('checkoutPromoInput').value = '';
+      document.getElementById('appliedPromoBadge').classList.add('hidden');
+      renderOrderSummary();
+    }
+
+    function openRedeemModal() {
+      toggleDrawer(false);
+      document.getElementById('modalRedeemFeedback').innerHTML = '';
+      const m = document.getElementById('redeemModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function redeemFromModal() {
+      const val = document.getElementById('modalRedeemInput').value;
+      const res = validateAndApplyCode(val);
+      const fb = document.getElementById('modalRedeemFeedback');
+      fb.innerHTML = `<p class="font-bold ${res.ok ? 'text-emerald-400' : 'text-rose-400'}">${res.msg}</p>`;
+      if (res.ok) {
+        setTimeout(() => closeModal('redeemModal'), 900);
+      }
+    }
+
+    // SUBMIT ORDER
+    function submitOrder() {
+      const service = appState.services[activeServiceId];
+      if (service.status === 'error') return alert('Layanan sedang maintenance.');
+      const item = service.items.find(i => i.id === selectedItemId);
+      if (!item) return alert('Silakan pilih nominal/paket terlebih dahulu pada Step 2.');
+
+      const f1 = (document.getElementById('targetField1')?.value || '').trim();
+      const f2 = (document.getElementById('targetField2')?.value || '').trim();
+      const f3 = (document.getElementById('targetField3')?.value || '').trim();
+      const buyerWa = document.getElementById('buyerWhatsappInput').value.trim();
+
+      if (!f1) return alert('Mohon lengkapi data akun / target pada Step 1.');
+      if (activeServiceId === 'topup_ml' && !f2) return alert('Mohon isi Zone ID Mobile Legends.');
+      if (activeServiceId === 'joki_ff' && !f2) return alert('Mohon isi Password login akun.');
+      if (activeServiceId === 'joki_kontak' && !f2) return alert('Mohon isi Nama Save Kontak (sv).');
+      if (!buyerWa) return alert('Mohon masukkan Nomor WhatsApp pembeli.');
+
+      const targetText = activeServiceId === 'joki_kontak'
+        ? `no:${f1} sv:${f2}`
+        : activeServiceId === 'topup_ml'
+          ? `${f1} (${f2})`
+          : activeServiceId === 'joki_ff'
+            ? `${f1} | Pass: ${f2}${f3 ? ' | Note: ' + f3 : ''}`
+            : f1;
+
+      const discount = appliedPromo ? Math.round(item.price * (appliedPromo.percent / 100)) : 0;
+      const total = Math.max(0, item.price - discount);
+      const orderId = 'DS-' + Math.floor(100000 + Math.random() * 900000);
+
+      const newOrder = {
+        id: orderId,
+        serviceId: service.id,
+        serviceName: service.name,
+        itemName: item.name,
+        target: targetText,
+        buyerWa,
+        paymentMethod: selectedPayment,
+        subtotal: item.price,
+        discount,
+        promoCode: appliedPromo ? appliedPromo.code : '',
+        total,
+        status: 'Menunggu Pembayaran',
+        createdAt: new Date().toLocaleString('id-ID')
+      };
+
+      appState.orders.unshift(newOrder);
+      saveState();
+      showInvoiceModal(newOrder);
+    }
+
+    function showInvoiceModal(order) {
+      document.getElementById('invOrderId').textContent = order.id;
+      const num = appState.payment.ewalletNumber || '083138606826';
+      const qrImg = appState.payment.qrisImage;
+
+      let payDetail = '';
+      if (order.paymentMethod === 'QRIS') {
+        payDetail = qrImg
+          ? `<div class="pt-2 flex flex-col items-center"><img src="${qrImg}" class="w-40 h-40 rounded-xl bg-white p-2 object-contain" /><p class="text-[11px] text-slate-400 mt-1">Scan QRIS di atas sesuai nominal</p></div>`
+          : `<p class="text-sky-400 font-bold">Transfer E-Wallet ke: ${num}</p>`;
+      } else {
+        payDetail = `
+          <div class="flex items-center justify-between bg-brand-card p-2.5 rounded-lg border border-brand-border mt-1">
+            <span class="font-mono font-extrabold text-sky-400">${order.paymentMethod}: ${num}</span>
+            <button onclick="copyText('${num}')" class="px-2.5 py-1 rounded bg-sky-500 text-slate-950 font-bold text-[11px]">Salin</button>
+          </div>
+        `;
+      }
+
+      document.getElementById('invoiceDetailsBox').innerHTML = `
+        <div class="flex justify-between"><span class="text-slate-400">Layanan</span><span class="font-bold text-white">${order.serviceName}</span></div>
+        <div class="flex justify-between"><span class="text-slate-400">Paket</span><span class="font-bold text-white">${order.itemName}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-slate-400">Data Target</span><span class="font-mono text-slate-200 text-right">${order.target}</span></div>
+        <div class="flex justify-between"><span class="text-slate-400">Total Bayar</span><span class="font-extrabold text-amber-400 text-sm">${formatRupiah(order.total)}</span></div>
+        <div class="pt-2 border-t border-brand-border">
+          <p class="text-slate-400 mb-1">Instruksi Pembayaran (${order.paymentMethod}):</p>
+          ${payDetail}
+        </div>
+      `;
+      const m = document.getElementById('invoiceModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    // TRACK MODAL
+    function openTrackModal() {
+      toggleDrawer(false);
+      renderTrackResults();
+      const m = document.getElementById('trackModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function renderTrackResults() {
+      const q = (document.getElementById('trackSearchInput')?.value || '').trim().toLowerCase();
+      const list = document.getElementById('trackResultsList');
+      const filtered = appState.orders.filter(o =>
+        !q || o.id.toLowerCase().includes(q) || o.buyerWa.toLowerCase().includes(q) || o.target.toLowerCase().includes(q)
+      );
+
+      if (filtered.length === 0) {
+        list.innerHTML = `<p class="text-center text-xs text-slate-400 py-6">Belum ada riwayat pesanan yang cocok.</p>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(o => `
+        <div class="p-3.5 rounded-xl bg-[#0b0e17] border border-brand-border space-y-1.5 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-mono font-extrabold text-sky-400">${o.id}</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${o.status === 'Selesai' ? 'bg-emerald-500/20 text-emerald-400' : o.status === 'Dibatalkan' ? 'bg-rose-500/20 text-rose-400' : 'bg-amber-500/20 text-amber-300'}">${o.status}</span>
+          </div>
+          <p class="font-bold text-white">${o.serviceName} — ${o.itemName}</p>
+          <p class="text-slate-400">Target: <span class="text-slate-200 font-mono">${o.target}</span></p>
+          <div class="flex justify-between text-[11px] text-slate-400 pt-1">
+            <span>${o.createdAt}</span>
+            <span class="font-extrabold text-amber-400">${formatRupiah(o.total)}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function closeModal(id) {
+      const m = document.getElementById(id);
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    // ADMIN GATE & DASHBOARD
+    function openAdminGate() {
+      toggleDrawer(false);
+      if (isAdminLoggedIn) {
+        showAdminDashboard();
+      } else {
+        document.getElementById('adminLoginError').classList.add('hidden');
+        const m = document.getElementById('adminLoginModal');
+        m.classList.remove('hidden');
+        m.classList.add('flex');
+      }
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('adminEmailInput').value.trim();
+      const pass = document.getElementById('adminPasswordInput').value.trim();
+      if (email === ADMIN_EMAIL && pass === ADMIN_PASS) {
+        isAdminLoggedIn = true;
+        sessionStorage.setItem('dhilz_admin_auth', '1');
+        closeModal('adminLoginModal');
+        showAdminDashboard();
+      } else {
+        document.getElementById('adminLoginError').classList.remove('hidden');
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      sessionStorage.removeItem('dhilz_admin_auth');
+      showStorefront();
+    }
+
+    function showStorefront() {
+      document.getElementById('adminDashboardView').classList.add('hidden');
+      document.getElementById('storefrontView').classList.remove('hidden');
+      refreshAllUI();
+    }
+
+    function showAdminDashboard() {
+      document.getElementById('storefrontView').classList.add('hidden');
+      document.getElementById('adminDashboardView').classList.remove('hidden');
+      switchAdminTab('status');
+      renderAdminDashboard();
+    }
+
+    function switchAdminTab(tabName) {
+      document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('adminTab-' + tabName).classList.remove('hidden');
+
+      document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+        const active = btn.dataset.admintab === tabName;
+        btn.className = `admin-tab-btn px-4 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition ${active ? 'bg-sky-500 text-slate-950' : 'bg-brand-card border border-brand-border text-slate-300 hover:border-slate-600'}`;
+      });
+    }
+
+    function renderAdminDashboard() {
+      const doneOrders = appState.orders.filter(o => o.status === 'Selesai');
+      const rev = doneOrders.reduce((sum, o) => sum + o.total, 0);
+      document.getElementById('statTotalOrders').textContent = appState.orders.length;
+      document.getElementById('statDoneOrders').textContent = doneOrders.length;
+      document.getElementById('statRevenue').textContent = formatRupiah(rev);
+      document.getElementById('statActivePromos').textContent = appState.promos.length;
+
+      // Tab 1: Monitor Status per 1 Layanan Utama
+      document.getElementById('adminServiceStatusList').innerHTML = Object.values(appState.services).map(s => {
+        const isErr = s.status === 'error';
+        return `
+          <div class="p-4 rounded-xl bg-[#0b0e17] border ${isErr ? 'border-rose-500/40' : 'border-brand-border'} space-y-3">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2.5">
+                <span class="text-2xl">${s.icon}</span>
+                <div>
+                  <h4 class="font-extrabold text-sm text-white">${s.name}</h4>
+                  <p class="text-[11px] text-slate-400">Kontrol status seluruh paket layanan ini</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-extrabold ${isErr ? 'bg-rose-500/20 text-rose-400' : 'bg-emerald-500/20 text-emerald-400'}">
+                ${isErr ? 'ERROR / MAINTENANCE' : 'NORMAL'}
+              </span>
+            </div>
+            <input id="errInput_${s.id}" type="text" value="${s.errorReason || ''}" placeholder="Catatan alasan error (opsional)" class="w-full h-9 px-3 rounded-lg bg-brand-card border border-brand-border text-xs text-white" />
+            <div class="flex gap-2">
+              <button onclick="setServiceStatus('${s.id}', 'normal')" class="flex-1 h-9 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 font-bold text-xs transition">
+                ✓ Set Normal
+              </button>
+              <button onclick="setServiceStatus('${s.id}', 'error')" class="flex-1 h-9 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-300 font-bold text-xs transition">
+                ⚠️ Tandai Error
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Tab 2: Orders
+      const ordersList = document.getElementById('adminOrdersList');
+      ordersList.innerHTML = appState.orders.length === 0
+        ? `<p class="text-xs text-slate-400">Belum ada pesanan masuk.</p>`
+        : appState.orders.map(o => `
+          <div class="p-4 rounded-xl bg-[#0b0e17] border border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+            <div class="space-y-1">
+              <div class="flex items-center gap-2">
+                <span class="font-mono font-extrabold text-sky-400">${o.id}</span>
+                <span class="text-slate-500">•</span>
+                <span class="text-slate-400">${o.createdAt}</span>
+              </div>
+              <p class="font-bold text-white">${o.serviceName} — ${o.itemName} (${formatRupiah(o.total)})</p>
+              <p class="text-slate-300 font-mono">Target: ${o.target} | WA: ${o.buyerWa} | Via: ${o.paymentMethod}</p>
+            </div>
+            <select onchange="updateOrderStatus('${o.id}', this.value)" class="h-9 px-3 rounded-lg bg-brand-card border border-brand-border text-xs font-bold text-white">
+              <option value="Menunggu Pembayaran" ${o.status === 'Menunggu Pembayaran' ? 'selected' : ''}>Menunggu Pembayaran</option>
+              <option value="Diproses" ${o.status === 'Diproses' ? 'selected' : ''}>Diproses</option>
+              <option value="Selesai" ${o.status === 'Selesai' ? 'selected' : ''}>Selesai</option>
+              <option value="Dibatalkan" ${o.status === 'Dibatalkan' ? 'selected' : ''}>Dibatalkan</option>
+            </select>
+          </div>
+        `).join('');
+
+      // Tab 3: Promos
+      const promoSvcSelect = document.getElementById('newPromoService');
+      if (promoSvcSelect.options.length === 0) {
+        promoSvcSelect.innerHTML = Object.values(appState.services).map(s => `<option value="${s.id}">${s.name}</option>`).join('');
+        populatePromoItemOptions();
+      }
+      document.getElementById('adminPromoList').innerHTML = appState.promos.length === 0
+        ? `<p class="text-xs text-slate-400">Belum ada kode diskon.</p>`
+        : appState.promos.map((p, idx) => {
+          const svc = appState.services[p.serviceId];
+          const itemObj = p.itemId === 'ALL' ? null : svc?.items.find(i => i.id === p.itemId);
+          return `
+            <div class="p-3.5 rounded-xl bg-[#0b0e17] border border-brand-border flex items-center justify-between gap-3 text-xs">
+              <div>
+                <span class="font-mono font-extrabold text-amber-400 text-sm">${p.code}</span>
+                <span class="ml-2 px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">Diskon ${p.percent}%</span>
+                <p class="text-slate-400 mt-1">${svc?.name || p.serviceId} • ${itemObj ? itemObj.name : 'Semua Paket'}</p>
+              </div>
+              <button onclick="deletePromo(${idx})" class="px-3 py-1.5 rounded-lg bg-rose-500/15 text-rose-400 font-bold hover:bg-rose-500/25">Hapus</button>
+            </div>
+          `;
+        }).join('');
+
+      // Tab 4: Products
+      renderAdminProducts();
+
+      // Tab 5: Payment & QR
+      document.getElementById('adminEwalletInput').value = appState.payment.ewalletNumber || '083138606826';
+      document.getElementById('adminOwnerNameInput').value = appState.payment.ownerName || 'Dhilz Store x Joki Elite';
+      const qrBox = document.getElementById('adminQrPreviewBox');
+      qrBox.innerHTML = appState.payment.qrisImage
+        ? `<img src="${appState.payment.qrisImage}" class="w-full h-full object-contain rounded-lg bg-white p-1" />`
+        : `<span class="text-[11px] text-slate-500 text-center">Belum ada gambar QRIS</span>`;
+    }
+
+    function setServiceStatus(serviceId, status) {
+      const reason = document.getElementById('errInput_' + serviceId)?.value.trim() || '';
+      appState.services[serviceId].status = status;
+      appState.services[serviceId].errorReason = status === 'error' ? (reason || 'Server sedang maintenance sementara') : '';
+      saveState();
+    }
+
+    function resetAllServiceStatus() {
+      Object.values(appState.services).forEach(s => {
+        s.status = 'normal';
+        s.errorReason = '';
+      });
+      saveState();
+    }
+
+    function updateOrderStatus(orderId, newStatus) {
+      const ord = appState.orders.find(o => o.id === orderId);
+      if (ord) {
+        ord.status = newStatus;
+        saveState();
+      }
+    }
+
+    function populatePromoItemOptions() {
+      const svcId = document.getElementById('newPromoService').value;
+      const svc = appState.services[svcId];
+      const itemSelect = document.getElementById('newPromoItem');
+      itemSelect.innerHTML = `<option value="ALL">Semua Paket di ${svc.name}</option>` +
+        svc.items.map(i => `<option value="${i.id}">${i.name} (${formatRupiah(i.price)})</option>`).join('');
+    }
+
+    function createPromoCode() {
+      const code = document.getElementById('newPromoCode').value.trim().toUpperCase();
+      const serviceId = document.getElementById('newPromoService').value;
+      const itemId = document.getElementById('newPromoItem').value;
+      const percent = Number(document.getElementById('newPromoPercent').value);
+
+      if (!code) return alert('Masukkan nama kode diskon!');
+      appState.promos = appState.promos.filter(p => p.code !== code);
+      appState.promos.unshift({ code, serviceId, itemId, percent });
+      document.getElementById('newPromoCode').value = '';
+      saveState();
+      alert(`Kode diskon ${code} (${percent}%) berhasil dibuat!`);
+    }
+
+    function deletePromo(index) {
+      appState.promos.splice(index, 1);
+      saveState();
+    }
+
+    function renderAdminProducts() {
+      const svcId = document.getElementById('adminProductFilter').value;
+      const svc = appState.services[svcId];
+      document.getElementById('adminProductList').innerHTML = svc.items.map((item, idx) => `
+        <div class="p-3 rounded-xl bg-[#0b0e17] border border-brand-border flex items-center justify-between gap-2 text-xs">
+          <div>
+            <p class="font-bold text-white">${item.name}</p>
+            <p class="text-amber-400 font-extrabold">${formatRupiah(item.price)}</p>
+          </div>
+          <button onclick="deleteProductItem('${svcId}', ${idx})" class="px-2.5 py-1 rounded-lg bg-rose-500/15 text-rose-400 font-bold">Hapus</button>
+        </div>
+      `).join('');
+    }
+
+    function addProductItem() {
+      const svcId = document.getElementById('adminProductFilter').value;
+      const name = document.getElementById('addItemName').value.trim();
+      const price = Number(document.getElementById('addItemPrice').value);
+      if (!name || price <= 0) return alert('Isi nama paket dan harga dengan benar.');
+
+      appState.services[svcId].items.push({
+        id: svcId + '_' + Date.now(),
+        name,
+        price
+      });
+      document.getElementById('addItemName').value = '';
+      document.getElementById('addItemPrice').value = '';
+      saveState();
+    }
+
+    function deleteProductItem(svcId, idx) {
+      appState.services[svcId].items.splice(idx, 1);
+      saveState();
+    }
+
+    function savePaymentConfig() {
+      appState.payment.ewalletNumber = document.getElementById('adminEwalletInput').value.trim() || '083138606826';
+      appState.payment.ownerName = document.getElementById('adminOwnerNameInput').value.trim() || 'Dhilz Store x Joki Elite';
+      saveState();
+      alert('Pengaturan nomor pembayaran berhasil disimpan!');
+    }
+
+    function handleQrFileUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        appState.payment.qrisImage = e.target.result;
+        saveState();
+        alert('Gambar QRIS berhasil diperbarui dan langsung tampil ke pembeli!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    const PAYMENT_STATUS_META = {
+      normal: {
+        label: 'NORMAL',
+        badgeClass: 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30',
+        alertTitle: 'Metode Pembayaran Normal',
+        defaultReason: ''
+      },
+      error: {
+        label: 'ERROR',
+        badgeClass: 'bg-rose-500/20 text-rose-400 border border-rose-500/30',
+        alertTitle: '⚠️ Metode Pembayaran Sedang Error',
+        defaultReason: 'Sistem pembayaran ini sedang mengalami error teknis. Silakan pilih metode lain.'
+      },
+      maintenance: {
+        label: 'MAINTENANCE',
+        badgeClass: 'bg-amber-500/20 text-amber-300 border border-amber-500/30',
+        alertTitle: '🔧 Metode Pembayaran Sedang Maintenance',
+        defaultReason: 'Metode pembayaran ini sedang dalam pemeliharaan rutin. Silakan gunakan metode pembayaran lain.'
+      },
+      unavailable: {
+        label: 'TIDAK TERSEDIA SEMENTARA',
+        badgeClass: 'bg-slate-600/30 text-slate-300 border border-slate-500/40',
+        alertTitle: '⏸️ Metode Pembayaran Tidak Tersedia Sementara',
+        defaultReason: 'Metode pembayaran ini tidak tersedia untuk sementara waktu.'
+      }
+    };
+
+    function getPaymentMethodState(method) {
+      const m = appState.payment?.methods?.[method];
+      if (!m) return { status: 'normal', reason: '' };
+      return {
+        status: PAYMENT_STATUS_META[m.status] ? m.status : 'normal',
+        reason: m.reason || ''
+      };
+    }
+
+    // Override renderPaymentBox to display payment method status & lock payment if error/maintenance/unavailable
+    const _baseRenderPaymentBox = renderPaymentBox;
+    renderPaymentBox = function() {
+      const num = appState.payment.ewalletNumber || '083138606826';
+      const owner = appState.payment.ownerName || 'Dhilz Store x Joki Elite';
+
+      document.querySelectorAll('.pay-btn').forEach(btn => {
+        const method = btn.dataset.pay;
+        const active = method === selectedPayment;
+        const mState = getPaymentMethodState(method);
+        const meta = PAYMENT_STATUS_META[mState.status];
+        const isBlocked = mState.status !== 'normal';
+
+        btn.className = `pay-btn p-3.5 rounded-xl border text-left transition ${
+          isBlocked
+            ? active
+              ? 'bg-rose-500/10 border-rose-400/70 opacity-85'
+              : 'bg-[#0b0e17] border-brand-border/70 opacity-70 hover:opacity-90'
+            : active
+              ? 'bg-sky-500/15 border-sky-400'
+              : 'bg-[#0b0e17] border-brand-border hover:border-slate-600'
+        }`;
+
+        const subLabels = {
+          QRIS: 'Scan Semua E-Wallet',
+          DANA: 'Transfer E-Wallet',
+          GOPAY: 'Transfer E-Wallet',
+          OVO: 'Transfer E-Wallet'
+        };
+        const titleColors = {
+          QRIS: 'text-white',
+          DANA: 'text-sky-400',
+          GOPAY: 'text-emerald-400',
+          OVO: 'text-purple-400'
+        };
+        const displayName = {
+          QRIS: 'QRIS',
+          DANA: 'DANA',
+          GOPAY: 'GoPay',
+          OVO: 'OVO'
+        }[method] || method;
+
+        btn.innerHTML = `
+          <div class="flex items-center justify-between gap-1">
+            <p class="font-extrabold text-sm ${titleColors[method] || 'text-white'}">${displayName}</p>
+            ${isBlocked ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold ${meta.badgeClass}">${meta.label}</span>` : ''}
+          </div>
+          <p class="text-[11px] text-slate-400 mt-0.5">${subLabels[method] || ''}</p>
+        `;
+      });
+
+      const currentPayState = getPaymentMethodState(selectedPayment);
+      const box = document.getElementById('paymentInstructionBox');
+
+      if (currentPayState.status !== 'normal') {
+        const meta = PAYMENT_STATUS_META[currentPayState.status];
+        const reasonText = currentPayState.reason || meta.defaultReason;
+        box.innerHTML = `
+          <div class="rounded-xl bg-rose-500/10 border border-rose-500/30 p-3.5 space-y-1.5 text-xs">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-extrabold text-rose-300">${meta.alertTitle} (${selectedPayment})</p>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold ${meta.badgeClass}">${meta.label}</span>
+            </div>
+            <p class="text-rose-200/90">${reasonText}</p>
+            <p class="text-[11px] text-slate-400">Silakan pilih metode pembayaran lain yang berstatus Normal untuk melanjutkan transaksi.</p>
+          </div>
+        `;
+        return;
+      }
+
+      if (selectedPayment === 'QRIS') {
+        const qrImg = appState.payment.qrisImage;
+        box.innerHTML = `
+          <div class="flex flex-col sm:flex-row items-center gap-4">
+            <div class="w-36 h-36 rounded-xl bg-white p-2 flex items-center justify-center shrink-0 overflow-hidden">
+              ${qrImg
+                ? `<img src="${qrImg}" alt="QRIS Pembayaran" class="w-full h-full object-contain" />`
+                : `<div class="text-center text-slate-800 text-[11px] font-bold px-2">QRIS Belum Diupload Admin.<br/>Gunakan DANA / GoPay / OVO: ${num}</div>`
+              }
+            </div>
+            <div class="space-y-1.5 text-xs text-center sm:text-left">
+              <p class="font-extrabold text-white text-sm">Scan QRIS (${owner})</p>
+              <p class="text-slate-400">Mendukung pembayaran lewat DANA, GoPay, OVO, ShopeePay, dan Mobile Banking.</p>
+              <p class="text-sky-400 font-semibold">Alternatif E-Wallet: ${num}</p>
+            </div>
+          </div>
+        `;
+      } else {
+        box.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p class="text-[11px] font-bold text-slate-400">Nomor Tujuan ${selectedPayment} (${owner})</p>
+              <p class="text-lg font-extrabold font-mono text-white tracking-wider mt-0.5">${num}</p>
+            </div>
+            <button onclick="copyText('${num}')" class="px-4 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/40 text-sky-300 text-xs font-extrabold transition">
+              📋 Salin Nomor
+            </button>
+          </div>
+        `;
+      }
+    };
+
+    // Guard renderOrderSummary & submitOrder when selected payment method is blocked
+    const _baseRenderOrderSummary = renderOrderSummary;
+    renderOrderSummary = function() {
+      _baseRenderOrderSummary();
+      const service = appState.services[activeServiceId];
+      const payState = getPaymentMethodState(selectedPayment);
+      const submitBtn = document.getElementById('submitOrderBtn');
+      if (service.status !== 'error' && payState.status !== 'normal') {
+        const meta = PAYMENT_STATUS_META[payState.status];
+        submitBtn.disabled = true;
+        submitBtn.textContent = `${selectedPayment} ${meta.label}`;
+        submitBtn.className = 'w-full h-11 rounded-xl bg-rose-500/20 border border-rose-500/30 text-rose-300 font-extrabold text-xs cursor-not-allowed';
+      }
+    };
+
+    const _baseSubmitOrder = submitOrder;
+    submitOrder = function() {
+      const payState = getPaymentMethodState(selectedPayment);
+      if (payState.status !== 'normal') {
+        const meta = PAYMENT_STATUS_META[payState.status];
+        return alert(`Metode pembayaran ${selectedPayment} sedang ${meta.label}: ${payState.reason || meta.defaultReason}`);
+      }
+      _baseSubmitOrder();
+    };
+
+    // Admin Payment Status Management
+    function setPaymentMethodStatus(method, status) {
+      const reasonInput = document.getElementById('payReason_' + method);
+      const customReason = reasonInput ? reasonInput.value.trim() : '';
+      const meta = PAYMENT_STATUS_META[status] || PAYMENT_STATUS_META.normal;
+      appState.payment.methods[method] = {
+        status,
+        reason: status === 'normal' ? '' : (customReason || meta.defaultReason)
+      };
+      saveState();
+    }
+
+    function resetAllPaymentStatus() {
+      ['QRIS', 'DANA', 'GOPAY', 'OVO'].forEach(m => {
+        appState.payment.methods[m] = { status: 'normal', reason: '' };
+      });
+      saveState();
+    }
+
+    // Direct Admin Login (Without Email Verification / OTP)
+    openAdminGate = function() {
+      toggleDrawer(false);
+      if (isAdminLoggedIn) {
+        showAdminDashboard();
+      } else {
+        document.getElementById('adminLoginError').classList.add('hidden');
+        document.getElementById('adminEmailInput').value = '';
+        document.getElementById('adminPasswordInput').value = '';
+        const m = document.getElementById('adminLoginModal');
+        m.classList.remove('hidden');
+        m.classList.add('flex');
+      }
+    };
+
+    // Extend renderAdminDashboard to populate Payment Status Grid
+    const _baseRenderAdminDashboard = renderAdminDashboard;
+    renderAdminDashboard = function() {
+      _baseRenderAdminDashboard();
+
+      const payGrid = document.getElementById('adminPaymentStatusGrid');
+      if (payGrid) {
+        const methodLabels = {
+          QRIS: 'QRIS (Scan Semua E-Wallet)',
+          DANA: 'DANA E-Wallet',
+          GOPAY: 'GoPay E-Wallet',
+          OVO: 'OVO E-Wallet'
+        };
+        payGrid.innerHTML = ['QRIS', 'DANA', 'GOPAY', 'OVO'].map(method => {
+          const st = getPaymentMethodState(method);
+          const meta = PAYMENT_STATUS_META[st.status];
+          return `
+            <div class="p-4 rounded-xl bg-[#0b0e17] border ${st.status !== 'normal' ? 'border-rose-500/40' : 'border-brand-border'} space-y-3 text-xs">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <h4 class="font-extrabold text-sm text-white">${methodLabels[method]}</h4>
+                  <p class="text-[11px] text-slate-400">Kontrol ketersediaan metode pembayaran</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold ${meta.badgeClass}">${meta.label}</span>
+              </div>
+              <input id="payReason_${method}" type="text" value="${st.reason || ''}" placeholder="Catatan alasan error / maintenance / tidak tersedia" class="w-full h-9 px-3 rounded-lg bg-brand-card border border-brand-border text-xs text-white" />
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="setPaymentMethodStatus('${method}', 'normal')" class="h-8 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 font-bold text-[11px] transition">
+                  ✓ Normal
+                </button>
+                <button onclick="setPaymentMethodStatus('${method}', 'error')" class="h-8 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/30 text-rose-300 font-bold text-[11px] transition">
+                  ⚠️ Error
+                </button>
+                <button onclick="setPaymentMethodStatus('${method}', 'maintenance')" class="h-8 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 font-bold text-[11px] transition">
+                  🔧 Maintenance
+                </button>
+                <button onclick="setPaymentMethodStatus('${method}', 'unavailable')" class="h-8 rounded-lg bg-slate-700/40 hover:bg-slate-700/60 border border-slate-600/50 text-slate-200 font-bold text-[11px] transition">
+                  ⏸️ Tidak Tersedia Sementara
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+    };
+
+    // Sinkronisasi server saat buka halaman & berkala antar HP
+    const _origHandleAdminLogin = handleAdminLogin;
+    handleAdminLogin = async function(e) {
+      e.preventDefault();
+      const email = document.getElementById('adminEmailInput').value.trim();
+      const pass = document.getElementById('adminPasswordInput').value.trim();
+      if (API_BASE) {
+        try {
+          const res = await fetch(`${API_BASE}/api/admin/login`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email, password: pass })
+          });
+          const data = await res.json();
+          if (res.ok && data.ok && data.token) {
+            adminAuthToken = data.token;
+            sessionStorage.setItem('dhilz_admin_token', adminAuthToken);
+            isAdminLoggedIn = true;
+            sessionStorage.setItem('dhilz_admin_auth', '1');
+            closeModal('adminLoginModal');
+            await syncFromServer();
+            showAdminDashboard();
+            return;
+          }
+          document.getElementById('adminLoginError').classList.remove('hidden');
+          return;
+        } catch (err) {}
+      }
+      _origHandleAdminLogin(e);
+    };
+
+    const _origSubmitOrderForServer = submitOrder;
+    submitOrder = async function() {
+      if (!API_BASE) {
+        _origSubmitOrderForServer();
+        return;
+      }
+      const payState = getPaymentMethodState(selectedPayment);
+      if (payState.status !== 'normal') {
+        const meta = PAYMENT_STATUS_META[payState.status];
+        return alert(`Metode pembayaran ${selectedPayment} sedang ${meta.label}: ${payState.reason || meta.defaultReason}`);
+      }
+      const service = appState.services[activeServiceId];
+      if (service.status === 'error') return alert('Layanan sedang maintenance.');
+      const item = service.items.find(i => i.id === selectedItemId);
+      if (!item) return alert('Silakan pilih nominal/paket terlebih dahulu pada Step 2.');
+
+      const f1 = (document.getElementById('targetField1')?.value || '').trim();
+      const f2 = (document.getElementById('targetField2')?.value || '').trim();
+      const f3 = (document.getElementById('targetField3')?.value || '').trim();
+      const buyerWa = document.getElementById('buyerWhatsappInput').value.trim();
+
+      if (!f1) return alert('Mohon lengkapi data akun / target pada Step 1.');
+      if (activeServiceId === 'topup_ml' && !f2) return alert('Mohon isi Zone ID Mobile Legends.');
+      if (activeServiceId === 'joki_ff' && !f2) return alert('Mohon isi Password login akun.');
+      if (activeServiceId === 'joki_kontak' && !f2) return alert('Mohon isi Nama Save Kontak (sv).');
+      if (!buyerWa) return alert('Mohon masukkan Nomor WhatsApp pembeli.');
+
+      const targetText = activeServiceId === 'joki_kontak'
+        ? `no:${f1} sv:${f2}`
+        : activeServiceId === 'topup_ml'
+          ? `${f1} (${f2})`
+          : activeServiceId === 'joki_ff'
+            ? `${f1} | Pass: ${f2}${f3 ? ' | Note: ' + f3 : ''}`
+            : f1;
+
+      try {
+        const res = await fetch(`${API_BASE}/api/orders`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            serviceId: service.id,
+            itemId: item.id,
+            target: targetText,
+            buyerWa,
+            paymentMethod: selectedPayment,
+            promoCode: appliedPromo ? appliedPromo.code : ''
+          })
+        });
+        const data = await res.json();
+        if (res.ok && data.ok && data.order) {
+          if (data.state) {
+            appState = data.state;
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            refreshAllUI();
+          }
+          showInvoiceModal(data.order);
+          return;
+        }
+        alert(data.message || 'Gagal mengirim pesanan ke server.');
+      } catch (err) {
+        _origSubmitOrderForServer();
+      }
+    };
+
+    const _origSetServiceStatus = setServiceStatus;
+    setServiceStatus = async function(serviceId, status) {
+      const reason = document.getElementById('errInput_' + serviceId)?.value.trim() || '';
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest(`/api/admin/services/${serviceId}/status`, 'PATCH', { status, errorReason: reason });
+        if (res && res.ok) return;
+      }
+      _origSetServiceStatus(serviceId, status);
+    };
+
+    const _origResetAllServiceStatus = resetAllServiceStatus;
+    resetAllServiceStatus = async function() {
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest('/api/admin/services/reset', 'POST');
+        if (res && res.ok) return;
+      }
+      _origResetAllServiceStatus();
+    };
+
+    const _origUpdateOrderStatus = updateOrderStatus;
+    updateOrderStatus = async function(orderId, newStatus) {
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest(`/api/admin/orders/${orderId}/status`, 'PATCH', { status: newStatus });
+        if (res && res.ok) return;
+      }
+      _origUpdateOrderStatus(orderId, newStatus);
+    };
+
+    const _origCreatePromoCode = createPromoCode;
+    createPromoCode = async function() {
+      const code = document.getElementById('newPromoCode').value.trim().toUpperCase();
+      const serviceId = document.getElementById('newPromoService').value;
+      const itemId = document.getElementById('newPromoItem').value;
+      const percent = Number(document.getElementById('newPromoPercent').value);
+      if (!code) return alert('Masukkan nama kode diskon!');
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest('/api/admin/promos', 'POST', { code, serviceId, itemId, percent });
+        if (res && res.ok) {
+          document.getElementById('newPromoCode').value = '';
+          alert(`Kode diskon ${code} (${percent}%) berhasil dibuat di server!`);
+          return;
+        }
+      }
+      _origCreatePromoCode();
+    };
+
+    const _origDeletePromo = deletePromo;
+    deletePromo = async function(index) {
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest(`/api/admin/promos/${index}`, 'DELETE');
+        if (res && res.ok) return;
+      }
+      _origDeletePromo(index);
+    };
+
+    const _origAddProductItem = addProductItem;
+    addProductItem = async function() {
+      const svcId = document.getElementById('adminProductFilter').value;
+      const name = document.getElementById('addItemName').value.trim();
+      const price = Number(document.getElementById('addItemPrice').value);
+      if (!name || price <= 0) return alert('Isi nama paket dan harga dengan benar.');
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest(`/api/admin/services/${svcId}/items`, 'POST', { name, price });
+        if (res && res.ok) {
+          document.getElementById('addItemName').value = '';
+          document.getElementById('addItemPrice').value = '';
+          return;
+        }
+      }
+      _origAddProductItem();
+    };
+
+    const _origDeleteProductItem = deleteProductItem;
+    deleteProductItem = async function(svcId, idx) {
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest(`/api/admin/services/${svcId}/items/${idx}`, 'DELETE');
+        if (res && res.ok) return;
+      }
+      _origDeleteProductItem(svcId, idx);
+    };
+
+    const _origSavePaymentConfig = savePaymentConfig;
+    savePaymentConfig = async function() {
+      const ewalletNumber = document.getElementById('adminEwalletInput').value.trim() || '083138606826';
+      const ownerName = document.getElementById('adminOwnerNameInput').value.trim() || 'Dhilz Store x Joki Elite';
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest('/api/admin/payment', 'PUT', { ewalletNumber, ownerName });
+        if (res && res.ok) {
+          alert('Pengaturan nomor pembayaran berhasil disimpan di server!');
+          return;
+        }
+      }
+      _origSavePaymentConfig();
+    };
+
+    const _origSetPaymentMethodStatus = setPaymentMethodStatus;
+    setPaymentMethodStatus = async function(method, status) {
+      const reasonInput = document.getElementById('payReason_' + method);
+      const customReason = reasonInput ? reasonInput.value.trim() : '';
+      const meta = PAYMENT_STATUS_META[status] || PAYMENT_STATUS_META.normal;
+      const updatedMethods = Object.assign({}, appState.payment.methods, {
+        [method]: {
+          status,
+          reason: status === 'normal' ? '' : (customReason || meta.defaultReason)
+        }
+      });
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest('/api/admin/payment', 'PUT', { methods: updatedMethods });
+        if (res && res.ok) return;
+      }
+      _origSetPaymentMethodStatus(method, status);
+    };
+
+    const _origResetAllPaymentStatus = resetAllPaymentStatus;
+    resetAllPaymentStatus = async function() {
+      const resetMethods = {
+        QRIS: { status: 'normal', reason: '' },
+        DANA: { status: 'normal', reason: '' },
+        GOPAY: { status: 'normal', reason: '' },
+        OVO: { status: 'normal', reason: '' }
+      };
+      if (API_BASE && adminAuthToken) {
+        const res = await adminApiRequest('/api/admin/payment', 'PUT', { methods: resetMethods });
+        if (res && res.ok) return;
+      }
+      _origResetAllPaymentStatus();
+    };
+
+    
+    // CLOUD SYNC UNTUK 1 FILE HTML STATIS (SINKRON LINTAS HP)
+    const CLOUD_CFG_KEY = 'dhilz_store_cloud_cfg_v1';
+    let isCloudSyncing = false;
+
+    function hydrateCloudConfigFromHash() {
+      try {
+        const h = window.location.hash || '';
+        if (!h.includes('cloud=')) return;
+        const encoded = h.split('cloud=')[1].split('&')[0];
+        if (!encoded) return;
+        const decoded = JSON.parse(decodeURIComponent(encoded));
+        if (decoded && decoded.endpoint) {
+          localStorage.setItem(CLOUD_CFG_KEY, JSON.stringify({
+            endpoint: String(decoded.endpoint).trim(),
+            apiKey: String(decoded.apiKey || '').trim()
+          }));
+        }
+      } catch (e) {}
+    }
+
+    function getCloudConfig() {
+      hydrateCloudConfigFromHash();
+      try {
+        return JSON.parse(localStorage.getItem(CLOUD_CFG_KEY) || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function openCloudSyncModal() {
+      toggleDrawer(false);
+      const cfg = getCloudConfig();
+      document.getElementById('cloudEndpointInput').value = cfg.endpoint || '';
+      document.getElementById('cloudApiKeyInput').value = cfg.apiKey || '';
+      document.getElementById('cloudSyncStatusText').textContent = cfg.endpoint
+        ? 'Status: Aktif tersinkron lintas HP ke endpoint cloud.'
+        : 'Status: Belum terhubung ke cloud (masih lokal di HP ini saja).';
+      const m = document.getElementById('cloudSyncModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    async function saveCloudConfig() {
+      const endpoint = document.getElementById('cloudEndpointInput').value.trim();
+      const apiKey = document.getElementById('cloudApiKeyInput').value.trim();
+      localStorage.setItem(CLOUD_CFG_KEY, JSON.stringify({ endpoint, apiKey }));
+      document.getElementById('cloudSyncStatusText').textContent = 'Menyinkronkan data lintas HP...';
+      await pullStateFromCloud(false);
+      await pushStateToCloud(true);
+      await pullStateFromCloud(false);
+      document.getElementById('cloudSyncStatusText').textContent = '✓ Terhubung & tersinkron ke cloud.';
+    }
+
+    function clearCloudConfig() {
+      localStorage.removeItem(CLOUD_CFG_KEY);
+      document.getElementById('cloudEndpointInput').value = '';
+      document.getElementById('cloudApiKeyInput').value = '';
+      document.getElementById('cloudSyncStatusText').textContent = '✓ Konfigurasi cloud dihapus (kembali ke mode lokal).';
+    }
+
+    function extractCloudPayload(rawData) {
+      if (!rawData || typeof rawData !== 'object') return null;
+      if (rawData.record && rawData.record.services) return rawData.record;
+      if (rawData.state && rawData.state.services) return rawData.state;
+      if (rawData.services) return rawData;
+      return null;
+    }
+
+    function mergeOrdersList(localOrders, remoteOrders) {
+      const map = new Map();
+      (Array.isArray(remoteOrders) ? remoteOrders : []).forEach(o => {
+        if (o && o.id) map.set(o.id, o);
+      });
+      (Array.isArray(localOrders) ? localOrders : []).forEach(o => {
+        if (o && o.id && !map.has(o.id)) map.set(o.id, o);
+      });
+      return Array.from(map.values());
+    }
+
+    async function pullStateFromCloud(showAlert = false) {
+      const cfg = getCloudConfig();
+      if (!cfg.endpoint || isCloudSyncing) return;
+      isCloudSyncing = true;
+      try {
+        const headers = {};
+        if (cfg.apiKey) headers['X-Master-Key'] = cfg.apiKey;
+        const res = await fetch(cfg.endpoint, { headers, cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const json = await res.json();
+        const remoteState = extractCloudPayload(json);
+        if (remoteState) {
+          const mergedOrders = mergeOrdersList(appState.orders, remoteState.orders);
+          appState = Object.assign({}, appState, remoteState, {
+            orders: mergedOrders,
+            payment: Object.assign({}, appState.payment, remoteState.payment || {})
+          });
+          _prevSaveState();
+          if (showAlert) alert('Data berhasil ditarik & disinkronkan dari cloud!');
+        }
+      } catch (e) {
+        if (showAlert) alert('Gagal menarik data dari cloud: ' + e.message);
+      } finally {
+        isCloudSyncing = false;
+      }
+    }
+
+    async function pushStateToCloud(showAlert = false) {
+      const cfg = getCloudConfig();
+      if (!cfg.endpoint) return;
+      try {
+        const headers = { 'Content-Type': 'application/json' };
+        if (cfg.apiKey) headers['X-Master-Key'] = cfg.apiKey;
+        const res = await fetch(cfg.endpoint, {
+          method: 'PUT',
+          headers,
+          body: JSON.stringify({
+            services: appState.services,
+            promos: appState.promos,
+            orders: appState.orders,
+            payment: appState.payment,
+            updatedAt: new Date().toISOString()
+          })
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        if (showAlert) alert('Data berhasil dikirim ke cloud & siap diakses lintas HP!');
+      } catch (e) {
+        if (showAlert) alert('Gagal mengirim data ke cloud: ' + e.message);
+      }
+    }
+
+    const _prevSaveState = saveState;
+    saveState = function() {
+      _prevSaveState();
+      pushStateToCloud(false);
+    };
+
+    hydrateCloudConfigFromHash();
+    pullStateFromCloud(false);
+    setInterval(() => pullStateFromCloud(false), 5000);
+
+    // INIT
+    refreshAllUI();
+    syncFromServer();
+    if (API_BASE) {
+      setInterval(syncFromServer, 5000);
+    }
+  </script>
+</body>
+</html>
